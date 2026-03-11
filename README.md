@@ -1,1 +1,1 @@
-# Iniciamos a configurar el proyecto
+# Iniciamos a configurar el proyecto SENA
